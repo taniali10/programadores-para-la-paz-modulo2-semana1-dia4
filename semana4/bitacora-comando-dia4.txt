@@ -1,8 +1,8 @@
 Bitácora de comando – Módulo 2 Semana 1 Día 4
 
-Nombre del estudiante:
-Fecha:
-Nombre de la rama:
+Nombre del estudiante: Tania Lizeth Trejo Santacruz
+Fecha: 18/05/2026
+Nombre de la rama: tania_lizeth_trejo_santacruz
 
 Comando nuevo del día:
 npm run api
@@ -11,60 +11,60 @@ Escribe los comandos que usaste durante la práctica.
 
 1. Comando usado para clonar el repositorio:
 
-Respuesta:
+Respuesta: git clone https://github.com/tu-usuario/programadores-para-la-paz-modulo2-semana1-dia4.git
 
 2. Comando usado para entrar a la carpeta del proyecto:
 
-Respuesta:
+Respuesta: cd .\programadores-para-la-paz-modulo2-semana1-dia4
 
 3. Comando usado para crear tu rama personal:
 
-Respuesta:
+Respuesta: git checkout -b tania_lizeth_trejo_santacruz
 
 4. Comando usado para verificar la rama:
 
-Respuesta:
+Respuesta: git branch
 
 5. Comando usado para instalar dependencias:
 
-Respuesta:
+Respuesta: npm install
 
 6. Comando usado para levantar la API:
 
-Respuesta:
+Respuesta: npm run api
 
 7. Dirección abierta en el navegador:
 
-Respuesta:
+Respuesta: http://localhost:3000
 
 8. Ruta usada para consultar propuestas:
 
-Respuesta:
+Respuesta: http://localhost:3000/api/propuestas
 
 9. Ruta usada para enviar propuestas:
 
-Respuesta:
+Respuesta: POST http://localhost:3000/api/propuestas
 
 10. Prueba realizada con campo vacío:
 
-Respuesta:
+Respuesta: Se dejó vacío el campo título y luego el campo mensaje para probar las validaciones de la API.
 
 11. Mensaje de validación observado:
 
-Respuesta:
+Respuesta: Falta el título. Toda propuesta debe tener un título claro.
 
 12. Comando usado para revisar cambios en Git:
 
-Respuesta:
+Respuesta: git status
 
 13. Comando usado para agregar cambios:
 
-Respuesta:
+Respuesta: git add .
 
 14. Comando usado para crear commit:
 
-Respuesta:
+Respuesta: git commit -m "API formulario JSON modulo 2 semana 1 dia 4"
 
 15. Comando usado para publicar la rama:
 
-Respuesta:
+Respuesta: git push -u origin tania_lizeth_trejo_santacruz

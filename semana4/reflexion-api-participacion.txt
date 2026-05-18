@@ -1,8 +1,8 @@
 Reflexión sobre API, participación y comunicación responsable – Módulo 2 Semana 1 Día 4
 
-Nombre del estudiante:
-Fecha:
-Nombre de la rama:
+Nombre del estudiante: Tania Lizeth Trejo Santacruz
+Fecha: 18/05/2026
+Nombre de la rama: tania_lizeth_trejo_santacruz
 
 Escribe una reflexión de 6 a 8 líneas respondiendo:
 
@@ -22,4 +22,7 @@ En tu respuesta menciona al menos tres de estas ideas:
 - reglas editoriales
 - moderación responsable
 
-Respuesta:
+Respuesta: Pienso que una plataforma comunitaria debe organizar y validar la información para evitar 
+la desinformación y generar confianza comunitaria. También es importante responder con claridad y 
+respeto para que las personas entiendan bien la información y puedan participar de manera responsable 
+en la comunidad.
